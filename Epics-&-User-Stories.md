@@ -1,4 +1,4 @@
-**Epic 1: As a user, I want to be able to manage my EduVerse space**
+****Epic 1: As a user, I want to be able to manage my EduVerse space****
 
 **User stories:**
  * As a user, I want to be able to login, so that I can access my EduVerse space on different devices
